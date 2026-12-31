@@ -1,3 +1,5 @@
+![MGS Chart](banner.png)
+
 # MGS Trading Tools
 
 I build trading tools for gold, forex and US indices, for MetaTrader 4/5 and the web.
